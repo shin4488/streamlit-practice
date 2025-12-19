@@ -1,0 +1,10 @@
+[project]
+name = "streamlit-practice"
+version = "0.1.0"
+description = "Streamlit practice app"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit",
+    "pandas",
+]
